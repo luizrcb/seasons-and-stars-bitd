@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rayners/fvtt-seasons-and-stars/refs/heads/main/shared/schemas/calendar-collection-v1.0.0.json",
+  "name": "Seasons & Stars: Blades in the Dark",
+  "description": "Custom Calendars for Blades in the Dark",
+  "version": "1.0.0",
+  "author": "Luber",
+  "calendars": [
+     {
+      "id": "bitd",
+      "name": "Duskvol Calendar",
+      "description": "A calendar for Blades in the Dark",
+      "file": "blades.json",
+      "preview": "",
+      "tags": ["blades-in-the-dark", "duskvol"],
+      "author": "Luber"
+    },
+     {
+      "id": "bitd-pt-br",
+      "name": "Calendário de Doskvol",
+      "description": "Um calendário para Blades in the Dark (pt-BR)",
+      "file": "blades-pt-br.json",
+      "preview": "",
+      "tags": ["blades-in-the-dark", "doskvol"],
+      "author": "Luber"
+    }
+  ]
+}

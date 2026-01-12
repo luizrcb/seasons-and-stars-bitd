@@ -1,0 +1,405 @@
+{
+  "id": "bitd",
+  "translations": {
+    "en": {
+      "label": "Duskvol Calendar (Blades in the Dark)",
+      "description": "The official calendar of Doskvol in the Shattered Isles. 1 year = 6 months = 60 days = 10 weeks of 6 days each. Time is measured by the electroplasmic lightning barriers and industrial rhythms of the city.",
+      "setting": "Blades in the Dark"
+    }
+  },
+  "sources": [
+    "https://docs.google.com/spreadsheets/d/1F4Tn4d9KeQ87nt5vKl0ArGVIYOxffREUs20kKfYVON8/edit?gid=0#gid=0"
+  ],
+  "year": {
+    "epoch": 0,
+    "currentYear": 847,
+    "prefix": "",
+    "suffix": " IE",
+    "startDay": 0
+  },
+  "leapYear": {
+    "rule": "none"
+  },
+  "months": [
+    {
+      "name": "Mendar",
+      "abbreviation": "Men",
+      "days": 60,
+      "description": "The depth of winter. The electroplasmic barriers hum against the eternal darkness outside the city. A time of scarce resources and increased criminal activity."
+    },
+    {
+      "name": "Kalivet",
+      "abbreviation": "Kal",
+      "days": 60,
+      "description": "Early spring. The first shipments of coal and raw materials arrive from the Imperium. The canals begin to thaw slightly."
+    },
+    {
+      "name": "Suran",
+      "abbreviation": "Sur",
+      "days": 60,
+      "description": "Late spring. Fog rolls thick from the Void Sea. Smugglers and sailors take advantage of the low visibility."
+    },
+    {
+      "name": "Ulsivet",
+      "abbreviation": "Uls",
+      "days": 60,
+      "description": "Early autumn. The harvest from the few vertical farms within the city is collected. Food prices fluctuate wildly."
+    },
+    {
+      "name": "Volnivet",
+      "abbreviation": "Vol",
+      "days": 60,
+      "description": "Late autumn. The cold returns swiftly. The Spirit Wardens are most active during this month, as ghost activity peaks."
+    },
+    {
+      "name": "Elisar",
+      "abbreviation": "Eli",
+      "days": 60,
+      "description": "The heart of winter. The lightning barriers glow brightest against the oppressive dark. The wealthy host opulent parties while the poor suffer in silence."
+    }
+  ],
+  "weekdays": [
+    {
+      "name": "Market Day",
+      "abbreviation": "Mkt",
+      "description": "New selections of wares become available in the markets of Doskvol."
+    },
+    {
+      "name": "Home Day",
+      "abbreviation": "Hom",
+      "description": "Traditionally, prisoners are released on this day in Crow's Foot district."
+    },
+    {
+      "name": "Commission Day",
+      "abbreviation": "Com",
+      "description": "Docks superstition holds that new ships are launched on this day for good fortune."
+    },
+    {
+      "name": "Requiem",
+      "abbreviation": "Req",
+      "description": "Legal proceedings for wills and testaments are traditionally held on this day in Charterhall."
+    },
+    {
+      "name": "Dust Day",
+      "abbreviation": "Dus",
+      "description": "Food stores for the poor typically run thin by this day, leading to increased tension in Charhollow."
+    },
+    {
+      "name": "Carillon",
+      "abbreviation": "Car",
+      "description": "New plays and operas debut in Brightstone on this day, attracting the city's elite."
+    }
+  ],
+  "intercalary": [],
+  "seasons": [
+    {
+      "name": "Winter",
+      "startMonth": 6,
+      "endMonth": 1,
+      "icon": "snowflake",
+      "description": "The cold season when the electroplasmic barriers work hardest. The city huddles closer, and crime in the shadows increases."
+    },
+    {
+      "name": "Spring",
+      "startMonth": 2,
+      "endMonth": 3,
+      "icon": "cloud-rain",
+      "description": "A season of thawing canals and thicker fog. Supply lines reopen, bringing both commerce and contraband."
+    },
+    {
+      "name": "Autumn",
+      "startMonth": 4,
+      "endMonth": 5,
+      "icon": "leaf",
+      "description": "A time of harvest and decay. The veil between the living and the dead grows thin, and Spirit Warden patrols double."
+    }
+  ],
+  "time": {
+    "hoursInDay": 24,
+    "minutesInHour": 60,
+    "secondsInMinute": 60,
+    "amPmNotation": {
+      "am": "AM",
+      "pm": "PM"
+    }
+  },
+  "canonicalHours": [
+    {
+      "name": "First Hour",
+      "startHour": 6,
+      "endHour": 7,
+      "description": "The first hour after dawn."
+    },
+    {
+      "name": "Second Hour",
+      "startHour": 7,
+      "endHour": 8,
+      "description": "The second hour after dawn."
+    },
+    {
+      "name": "Third Hour",
+      "startHour": 8,
+      "endHour": 9,
+      "description": "The third hour after dawn."
+    },
+    {
+      "name": "Fourth Hour",
+      "startHour": 9,
+      "endHour": 10,
+      "description": "The fourth hour after dawn."
+    },
+    {
+      "name": "Fifth Hour",
+      "startHour": 10,
+      "endHour": 11,
+      "description": "The fifth hour after dawn."
+    },
+    {
+      "name": "Sixth Hour",
+      "startHour": 11,
+      "endHour": 12,
+      "description": "The sixth hour after dawn."
+    },
+    {
+      "name": "Seventh Hour",
+      "startHour": 12,
+      "endHour": 13,
+      "description": "The seventh hour after dawn."
+    },
+    {
+      "name": "Eighth Hour",
+      "startHour": 13,
+      "endHour": 14,
+      "description": "The eighth hour after dawn."
+    },
+    {
+      "name": "Ninth Hour",
+      "startHour": 14,
+      "endHour": 15,
+      "description": "The ninth hour after dawn."
+    },
+    {
+      "name": "Tenth Hour",
+      "startHour": 15,
+      "endHour": 16,
+      "description": "The tenth hour after dawn."
+    },
+    {
+      "name": "Eleventh Hour",
+      "startHour": 16,
+      "endHour": 17,
+      "description": "The eleventh hour after dawn."
+    },
+    {
+      "name": "Twelfth Hour",
+      "startHour": 17,
+      "endHour": 18,
+      "description": "The twelfth hour after dawn."
+    },
+    {
+      "name": "Honor",
+      "startHour": 18,
+      "endHour": 19,
+      "description": "The first hour after dusk."
+    },
+    {
+      "name": "Song",
+      "startHour": 19,
+      "endHour": 20,
+      "description": "The second hour after dusk."
+    },
+    {
+      "name": "Silver",
+      "startHour": 20,
+      "endHour": 21,
+      "description": "The third hour after dusk."
+    },
+    {
+      "name": "Thread",
+      "startHour": 21,
+      "endHour": 22,
+      "description": "The fourth hour after dusk."
+    },
+    {
+      "name": "Flame",
+      "startHour": 22,
+      "endHour": 23,
+      "description": "The fifth hour after dusk."
+    },
+    {
+      "name": "Pearls",
+      "startHour": 23,
+      "endHour": 0,
+      "description": "The sixth hour after dusk."
+    },
+    {
+      "name": "Silk",
+      "startHour": 0,
+      "endHour": 1,
+      "description": "The seventh hour after dusk."
+    },
+    {
+      "name": "Wine",
+      "startHour": 1,
+      "endHour": 2,
+      "description": "The eighth hour after dusk."
+    },
+    {
+      "name": "Ashes",
+      "startHour": 2,
+      "endHour": 3,
+      "description": "The ninth hour after dusk."
+    },
+    {
+      "name": "Coal",
+      "startHour": 3,
+      "endHour": 4,
+      "description": "The tenth hour after dusk."
+    },
+    {
+      "name": "Chains",
+      "startHour": 4,
+      "endHour": 5,
+      "description": "The eleventh hour after dusk."
+    },
+    {
+      "name": "Smoke",
+      "startHour": 5,
+      "endHour": 6,
+      "description": "The twelfth hour after dusk."
+    }
+  ],
+  "moons": [],
+  "events": [
+    {
+      "id": "moontide-1",
+      "name": "Moontide",
+      "description": "An informal holiday at the end of each month honouring a forgotten sky deity, marked by whispered toasts in taverns.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 1,
+        "day": 60
+      },
+      "visibility": "player-visible",
+      "color": "#7986CB",
+      "icon": "fas fa-moon"
+    },
+    {
+      "id": "moontide-2",
+      "name": "Moontide",
+      "description": "An informal holiday at the end of each month honouring a forgotten sky deity, marked by whispered toasts in taverns.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 2,
+        "day": 60
+      },
+      "visibility": "player-visible",
+      "color": "#7986CB",
+      "icon": "fas fa-moon"
+    },
+    {
+      "id": "moontide-3",
+      "name": "Moontide",
+      "description": "An informal holiday at the end of each month honouring a forgotten sky deity, marked by whispered toasts in taverns.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 3,
+        "day": 60
+      },
+      "visibility": "player-visible",
+      "color": "#7986CB",
+      "icon": "fas fa-moon"
+    },
+    {
+      "id": "moontide-4",
+      "name": "Moontide",
+      "description": "An informal holiday at the end of each month honouring a forgotten sky deity, marked by whispered toasts in taverns.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 4,
+        "day": 60
+      },
+      "visibility": "player-visible",
+      "color": "#7986CB",
+      "icon": "fas fa-moon"
+    },
+    {
+      "id": "moontide-5",
+      "name": "Moontide",
+      "description": "An informal holiday at the end of each month honouring a forgotten sky deity, marked by whispered toasts in taverns.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 5,
+        "day": 60
+      },
+      "visibility": "player-visible",
+      "color": "#7986CB",
+      "icon": "fas fa-moon"
+    },
+    {
+      "id": "moontide-6",
+      "name": "Moontide",
+      "description": "An informal holiday at the end of each month honouring a forgotten sky deity, marked by whispered toasts in taverns.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 6,
+        "day": 60
+      },
+      "visibility": "player-visible",
+      "color": "#7986CB",
+      "icon": "fas fa-moon"
+    },
+    {
+      "id": "arkenvorn",
+      "name": "Arkenvorn",
+      "description": "A solemn day honouring the institution of the Spirit Wardens. Processions through Nightmarket are common.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 1,
+        "day": 4
+      },
+      "visibility": "player-visible",
+      "color": "#4DB6AC",
+      "icon": "fas fa-ghost"
+    },
+    {
+      "id": "unison",
+      "name": "Unison",
+      "description": "Commemorates the end of the Unity War with Skovlan. Celebrated by loyalists, cursed by Skovlander refugees.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 3,
+        "day": 25
+      },
+      "visibility": "player-visible",
+      "color": "#FFB74D",
+      "icon": "fas fa-handshake"
+    },
+    {
+      "id": "gratitude",
+      "name": "Gratitude",
+      "description": "A day of mandatory thanksgiving for the ascension of the Immortal Emperor. Public displays of loyalty are expected.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 6,
+        "day": 30
+      },
+      "visibility": "player-visible",
+      "color": "#E57373",
+      "icon": "fas fa-crown"
+    },
+    {
+      "id": "doskvorn",
+      "name": "Doskvorn",
+      "description": "A collective birthday celebration for all citizens of Doskvol. Small gifts are exchanged.",
+      "recurrence": {
+        "type": "fixed",
+        "month": 3,
+        "day": 59
+      },
+      "visibility": "player-visible",
+      "color": "#64B5F6",
+      "icon": "fas fa-birthday-cake"
+    }
+  ]
+}
